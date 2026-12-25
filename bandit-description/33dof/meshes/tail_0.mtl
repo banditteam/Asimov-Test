@@ -1,0 +1,3 @@
+newmtl tail_0_material
+Kd 1 1 1
+map_Kd tail_color.png

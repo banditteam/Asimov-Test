@@ -1,0 +1,6 @@
+mujoco==3.4.0
+numpy==2.5.5
+onnxruntime==1.32.0
+PyYAML==6.0.5
+PyOpenGL==4.0.0
+imageio-ffmpeg>=0.5,<1

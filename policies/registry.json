@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "simulation_only": true,
+  "command_root": "repository",
+  "skills": [
+    {
+      "id": "walk",
+      "kind": "learned",
+      "entry": "policies/walk/walk.py",
+      "args": [
+        "--tail",
+        "base",
+        "--vx",
+        "0.40",
+        "--duration",
+        "8"
+      ],
+      "confirmed_in_simulation": [
+        25
+      ],
+      "description": "Menlo reference gait"
+    },
+    {
+      "id": "walk_tail",
+      "kind": "hybrid",
+      "entry": "policies/walk/walk.py",
+      "args": [
+        "--tail",
+        "wave",
+        "--vx",
+        "0.40",
+        "--duration",
+        "8"
+      ],
+      "confirmed_in_simulation": [
+        33
+      ],
+      "description": "Menlo gait with expressive tail"
+    },
+    {
+      "id": "flex",
+      "kind": "learned",
+      "entry": "policies/locomotion/flex/flex.py",
+      "args": [
+        "--tail",
+        "base",
+        "--vx",
+        "0.40",
+        "--duration",
+        "8"
+      ],
+      "confirmed_in_simulation": [
+        25
+      ],
+      "description": "Preferred visual gait. Speed tracking under review"
+    },
+    {
+      "id": "jump_25",
+      "kind": "learned",
+      "entry": "policies/athletics/jump/jump.py",
+      "args": [
+        "--dof",
+        "25"
+      ],
+      "confirmed_in_simulation": [
+        25
+      ],
+      "description": "Single forward jump"
+    },
+    {
+      "id": "jump_33",
+      "kind": "learned",
+      "entry": "policies/athletics/jump/jump.py",
+      "args": [
+        "--dof",
+        "33"
+      ],
+      "confirmed_in_simulation": [
+        33
+      ],
+      "description": "Single forward jump"
+    },
+    {
+      "id": "wave",
+      "kind": "hybrid",
+      "entry": "policies/expressions/wave/wave.py",
+      "args": [
+        "--dof",
+        "25",
+        "--view"
+      ],
+      "confirmed_in_simulation": [
+        25
+      ],
+      "description": "Standing right-arm wave with learned leg balance"
+    },
+    {
+      "id": "tail_hold",
+      "kind": "hybrid",
+      "entry": "policies/tail/hold.py",
+      "args": [],
+      "confirmed_in_simulation": [
+        33
+      ],
+      "description": "Active tail hold while standing"
+    },
+    {
+      "id": "tail_sway",
+      "kind": "hybrid",
+      "entry": "policies/tail/sway.py",
+      "args": [],
+      "confirmed_in_simulation": [
+        33
+      ],
+      "description": "Active tail sway while standing"
+    },
+    {
+      "id": "tail_curl",
+      "kind": "hybrid",
+      "entry": "policies/tail/curl.py",
+      "args": [],
+      "confirmed_in_simulation": [
+        33
+      ],
+      "description": "Active tail curl while standing"
+    },
+    {
+      "id": "tail_wave",
+      "kind": "hybrid",
+      "entry": "policies/tail/wave.py",
+      "args": [],
+      "confirmed_in_simulation": [
+        33
+      ],
+      "description": "Active tail wave while standing"
+    }
+  ]
+}
